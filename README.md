@@ -1,30 +1,65 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=335f47&height=120&section=header"/>
+<img width="100%" alt="Banner Galáxia Pixel Art Animada" src="./assets/banner.svg"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=56bfa4&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Bruna+Elisa+Prestes+Almeida;I'm+19+years+old;I'm+from+Brazil;Im+a+systems+Development+student;Be+Welcome!+:%29)](https://git.io/typing-svg)
+<table>
+  <tr>
+    <td width="180" valign="middle" align="center">
+      <img width="160" alt="Bruna Elisa Prestes de Almeida" src="./assets/avatar.png"/>
+    </td>
+    <td valign="middle">
+      <h3>Hi, I'm Bruna Elisa Prestes de Almeida</h3>
+      <p>
+        Computer Engineering student at <strong>UNISO</strong> (Sorocaba, Brazil) and Back-end &amp; Post-Quantum Cryptography (PQC) R&amp;D intern at <strong>First Tech</strong> <em>(she/her)</em>.
+      </p>
+      <p>
+        Currently focused on cryptographic inventory and quantum-resistant algorithms, building REST APIs with <strong>Kotlin, Spring Boot, and PostgreSQL</strong>, and studying quantum &amp; photonic computing at <strong>LACQ-UNISO</strong> (Academic League of Quantum Computing).
+      </p>
+    </td>
+  </tr>
+</table>
 
+## Recognition
 
-- 💚 Pronomes: Ela/Dela
+<p>
+  <img width="26" align="absmiddle" alt="Silver medal" src="./assets/medal-silver.svg"/>
+  <strong>HaQuantum 2026</strong>, quantum technologies hackathon by Instituto Foton: finalist.
+</p>
+<p>
+  <img width="26" align="absmiddle" alt="Gold medal" src="./assets/medal-gold.svg"/>
+  <strong>NASA Space Apps 2026:</strong> local winner (1st place out of 31 teams) and Global Nominee with Astro Romana, a cooperative Mars mission simulator.
+</p>
 
-<div style="display: inline_block"><br>
-  
-  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Rafa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-plain.svg">
-</div>
+## Projects
 
----
-**Entre em contato comigo**
+- [HaQuantum QAOA](https://github.com/Sabor-Pinguim/HaQuantum_QAOA): multi-objective QAOA/QUBO solution (16 qubits, COBYLA) built with Ket and Python to balance CO₂ emissions and travel time in sustainable urban delivery routing (HaQuantum 2026 finalist, Instituto Foton). Authored the team's technical guide report and pitch video script.
+- [Astro Romana](https://github.com/Sabor-Pinguim/astro-romana-release): 3D cooperative Mars mission simulator built with Three.js and Node.js in 48 hours for NASA Space Apps 2026, designed to spark young people's interest in space and engineering.
+- [AcessiBus](https://github.com/frazatti/acessibus): app that empowers blind people to use public transit independently, in partnership with ASAC Sorocaba.
+- [Republique!](https://republique.vercel.app): student housing platform with Next.js, Supabase, and PostGIS.
 
-<div align="center"> 
-  <a href="https://discord.com/users/866117746912002090">
-  <img src="https://logos-download.com/wp-content/uploads/2021/01/Discord_Logo_full.png" alt="discord" height=25>
-</a>
-<a href = "mailto:bruna.elisa.prestes@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/elisaprestes" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 30px" target="_blank"></a>
-  <a href="https://instagram.com/elisaprestess" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"</a>
- </div>
+## Technologies
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=335f47&height=120&section=footer"/>
+![Kotlin](https://img.shields.io/badge/Kotlin-4e3380?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-4e3380?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-4e3380?style=for-the-badge&logo=springboot&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-4e3380?style=for-the-badge&logo=gradle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4e3380?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-4e3380?style=for-the-badge&logo=supabase&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-4e3380?style=for-the-badge&logo=swagger&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-4e3380?style=for-the-badge&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-4e3380?style=for-the-badge&logo=docker&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-4e3380?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-4e3380?style=for-the-badge&logo=python&logoColor=white)
+![Ket](https://img.shields.io/badge/Ket-4e3380?style=for-the-badge&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-4e3380?style=for-the-badge&logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-4e3380?style=for-the-badge&logo=angular&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-4e3380?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-4e3380?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-4e3380?style=for-the-badge&logo=blender&logoColor=white)
+![Git](https://img.shields.io/badge/Git-4e3380?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-4e3380?style=for-the-badge&logo=linux&logoColor=white)
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4e3380?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elisaprestes)
+[![Email](https://img.shields.io/badge/Email-4e3380?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bruna.elisa.prestes@gmail.com)
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=4e3380&height=120&section=footer"/>
