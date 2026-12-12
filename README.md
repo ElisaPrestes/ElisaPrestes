@@ -33,7 +33,7 @@
 - [HaQuantum QAOA](https://github.com/Sabor-Pinguim/HaQuantum_QAOA): multi-objective QAOA/QUBO solution (16 qubits, COBYLA) built with Ket and Python to balance CO₂ emissions and travel time in sustainable urban delivery routing (HaQuantum 2026 finalist, Instituto Foton). Authored the team's technical guide report and pitch video script.
 - [Astro Romana](https://github.com/Sabor-Pinguim/astro-romana-release): 3D cooperative Mars mission simulator built with Three.js and Node.js in 48 hours for NASA Space Apps 2026, designed to spark young people's interest in space and engineering.
 - [AcessiBus](https://github.com/frazatti/acessibus): app that empowers blind people to use public transit independently, in partnership with ASAC Sorocaba.
-- [Republique!](https://republique.vercel.app): student housing platform with Next.js, Supabase, and PostGIS.
+- [Republique!](https://republique.vercel.app): student housing platform built with Next.js, Supabase, and PostGIS to connect university students across Brazil looking to share housing and build student communities together.
 
 ## Technologies
 
