@@ -28,12 +28,35 @@
   <strong>NASA Space Apps 2026:</strong> local winner (1st place out of 31 teams) and Global Nominee with Astro Romana, a cooperative Mars mission simulator.
 </p>
 
-## Projects
+## Selected work
 
-- [HaQuantum QAOA](https://github.com/Sabor-Pinguim/HaQuantum_QAOA): multi-objective QAOA/QUBO solution (16 qubits, COBYLA) built with Ket and Python to balance CO₂ emissions and travel time in sustainable urban delivery routing (HaQuantum 2026 finalist, Instituto Foton). Authored the team's technical guide report and pitch video script.
-- [Astro Romana](https://github.com/Sabor-Pinguim/astro-romana-release): 3D cooperative Mars mission simulator built with Three.js and Node.js in 48 hours for NASA Space Apps 2026, designed to spark young people's interest in space and engineering.
-- [AcessiBus](https://github.com/frazatti/acessibus): app that empowers blind people to use public transit independently, in partnership with ASAC Sorocaba.
-- [Republique!](https://republique.vercel.app): student housing platform built with Next.js, Supabase, and PostGIS to connect university students across Brazil looking to share housing and build student communities together.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sabor-Pinguim/astro-romana-release"><b>Astro Romana</b></a><br>
+      <sub>Cooperative 3D Mars mission simulator built in 48 hours to spark young people's interest in space and engineering. Local winner and Global Nominee, NASA Space Apps 2026.</sub><br><br>
+      <code>Three.js</code> <code>Node.js</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sabor-Pinguim/HaQuantum_QAOA"><b>HaQuantum QAOA</b></a><br>
+      <sub>Multi-objective QAOA/QUBO routing for sustainable urban delivery, balancing CO₂ emissions and travel time. I authored the team's technical report and pitch script. HaQuantum 2026 finalist.</sub><br><br>
+      <code>Python</code> <code>Ket</code> <code>QAOA</code> <code>16 qubits</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/frazatti/acessibus"><b>AcessiBus</b></a><br>
+      <sub>Voice assistant designed to help blind people use public transit more independently, developed with ASAC Sorocaba.</sub><br><br>
+      <code>Google ADK</code> <code>Gemini Live</code> <code>Google Maps API</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://republique.vercel.app"><b>Republique!</b></a><br>
+      <sub>Platform connecting university students across Brazil who want to share housing and build student communities.</sub><br><br>
+      <code>Next.js</code> <code>Supabase</code> <code>PostGIS</code>
+    </td>
+  </tr>
+</table>
+
 
 ## Technologies
 
