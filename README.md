@@ -57,24 +57,20 @@
   </tr>
 </table>
 
-
 ## Technologies
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-4e3380?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-4e3380?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4e3380?style=for-the-badge&logo=springboot&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-4e3380?style=for-the-badge&logo=gradle&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4e3380?style=for-the-badge&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4e3380?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-4e3380?style=for-the-badge&logo=supabase&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-4e3380?style=for-the-badge&logo=swagger&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-4e3380?style=for-the-badge&logo=postman&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-4e3380?style=for-the-badge&logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-4e3380?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-4e3380?style=for-the-badge&logo=python&logoColor=white)
 ![Ket](https://img.shields.io/badge/Ket-4e3380?style=for-the-badge&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-4e3380?style=for-the-badge&logo=typescript&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-4e3380?style=for-the-badge&logo=angular&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-4e3380?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-4e3380?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-4e3380?style=for-the-badge&logo=blender&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-4e3380?style=for-the-badge&logo=git&logoColor=white)
